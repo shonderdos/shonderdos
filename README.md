@@ -58,13 +58,13 @@ Deliver real-time operational insights to enhance decision-making for airport ma
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 7 hrs
+Total Time: 6 hrs 30 mins
 
-TypeScript   3 hrs 38 mins         █████████████░░░░░░░░░░░░   51.62 %
-HTML         2 hrs 38 mins         █████████▒░░░░░░░░░░░░░░░   37.48 %
-JSON         29 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.91 %
-Markdown     10 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
-Other        3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
+TypeScript   3 hrs 48 mins         ██████████████▒░░░░░░░░░░   57.69 %
+HTML         2 hrs 14 mins         ████████▒░░░░░░░░░░░░░░░░   33.82 %
+JSON         26 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.70 %
+Other        6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.52 %
+netrw        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
 ```
 
 <!--END_SECTION:waka-->
