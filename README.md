@@ -25,6 +25,7 @@ Collaborated with international teams to deliver secure, user-friendly solutions
 Deliver real-time operational insights to enhance decision-making for airport management.
 ##  Courses
 ##### 2026
+- **Rapid Application Development with Code Generation** - *Lukas Ruebbelke*
 - **Claude Code** - *Lydia Hallie*
 - **Domain Modeling for Humans and AI** - *Mike North*
 - **TypeScript Monorepos: Architect Maintainable Codebases** - *Mike North*
